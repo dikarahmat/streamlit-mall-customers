@@ -7,6 +7,3 @@ textColor = "#3D4A66"
 
 [browser]
 gatherUsageStats = false
-
-[server]
-headless = false
