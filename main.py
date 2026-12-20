@@ -803,21 +803,4 @@ pg = st.navigation({
     ],
 })
 
-# Blok informasi kelompok di bagian bawah sidebar
-with st.sidebar:
-    st.markdown("---")
-    st.caption(
-        f"**Tugas {MATKUL}**  \n"
-        "Segmentasi Pelanggan Mall — K-Means  \n"
-        f"Kelas {KELAS} · {KAMPUS}"
-    )
-    daftar = "<br>".join(f"• {a['nama']} ({a['nim']})" for a in ANGGOTA)
-    st.markdown(
-        "<div style='font-size:0.83rem; color:#3D4A66; line-height:1.55;'>"
-        f"<b>Disusun oleh {KELOMPOK}:</b><br>{daftar}<br><br>"
-        f"<span style='color:#7C89A6; font-size:0.78rem;'>Dosen: {DOSEN}</span>"
-        "</div>",
-        unsafe_allow_html=True,
-    )
-
 pg.run()
